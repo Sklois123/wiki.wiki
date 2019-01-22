@@ -8,4 +8,3 @@ Paper in InForSec学术年会
 6. 一个基于深度学习的漏洞检测系统 [VulDeePecker: A Deep Learning-Based System for Vulnerability Detection](https://github.com/Sklois123/wiki/blob/master/paper/VulDeePecker%20A%20Deep%20Learning-Based%20System%20for%20Vulnerability%20Detection.pdf)
 7. 基于隐蔽声音信号的安卓设备图案密码锁破解方法 [PatternListener: Cracking Android Pattern Lock Using Acoustic Signals](https://github.com/Sklois123/wiki/blob/master/paper/PatternListener%20Cracking%20Android%20Pattern%20Lock%20Using%20Acoustic%20Signals.pdf)
 
-ps [安排](https://github.com/Sklois123/wiki/blob/master/paper/%E8%AE%BA%E6%96%87%E5%AE%89%E6%8E%92.xlsx)
